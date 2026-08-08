@@ -1,0 +1,14 @@
+.DS_Store
+
+# Généré par `xcodegen generate` à partir de project.yml — pas de source de vérité ici.
+*.xcodeproj/
+
+build/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+xcuserdata/
+.build/
+*.ipa
+*.dSYM
+*.dSYM.zip
